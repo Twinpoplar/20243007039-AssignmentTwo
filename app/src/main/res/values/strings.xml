@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">AssignmentTwo</string>
+
+    <!-- MainActivity -->
+    <string name="play_game">Play Game</string>
+    <string name="leaderboard">Leaderboard</string>
+
+    <!-- GameActivity -->
+    <string name="timer_format">Timer: %1$d</string>
+    <string name="score_format">Score: %1$d</string>
+
+    <!-- PlayerActivity -->
+    <string name="avatar_colour">Avatar Colour</string>
+    <string name="avatar_grey">Grey</string>
+    <string name="avatar_blue">Blue</string>
+    <string name="avatar_orange">Orange</string>
+    <string name="avatar_green">Green</string>
+    <string name="avatar_purple">Purple</string>
+    <string name="avatar_pink">Pink</string>
+    <string name="enter_name">Enter name</string>
+    <string name="submit">Submit</string>
+</resources>
