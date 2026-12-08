@@ -6,6 +6,8 @@
     <string name="leaderboard">Leaderboard</string>
 
     <!-- GameActivity -->
+    <string name="timer_zero">Timer: 0</string>
+    <string name="score_zero">Score: 0</string>
     <string name="timer_format">Timer: %1$d</string>
     <string name="score_format">Score: %1$d</string>
 

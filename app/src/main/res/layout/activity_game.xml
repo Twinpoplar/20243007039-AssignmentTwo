@@ -34,8 +34,8 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:gravity="center"
-                android:textAppearance="?android:attr/textAppearanceLarge"
-                tools:text="Timer: 30" />
+                android:text="@string/timer_zero"
+                android:textAppearance="?attr/textAppearanceTitleMedium" />
 
             <TextView
                 android:id="@+id/tv_score_text"
@@ -43,8 +43,8 @@
                 android:layout_height="match_parent"
                 android:layout_weight="1"
                 android:gravity="center"
-                android:textAppearance="?android:attr/textAppearanceLarge"
-                tools:text="Score: 0" />
+                android:text="@string/score_zero"
+                android:textAppearance="?attr/textAppearanceTitleMedium" />
         </LinearLayout>
     </LinearLayout>
 

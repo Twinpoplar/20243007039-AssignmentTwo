@@ -24,14 +24,15 @@
         android:layout_weight="1"
         android:gravity="bottom"
         android:textAlignment="center"
+        android:textAppearance="?attr/textAppearanceHeadlineSmall"
         android:textColor="@color/purple"
-        android:textSize="24sp"
         tools:text="Score: 2" />
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="0dp"
         android:layout_margin="20dp"
+        android:layout_weight="1"
         android:gravity="center_vertical"
         android:orientation="vertical">
 
@@ -43,13 +44,6 @@
             android:importantForAutofill="no"
             android:inputType="textPersonName"
             android:textAppearance="?android:attr/textAppearanceLarge" />
-
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/avatar_colour"
-            android:textColor="@color/purple"
-            android:textSize="24sp" />
     </LinearLayout>
 
     <LinearLayout
@@ -59,6 +53,13 @@
         android:layout_weight="6"
         android:gravity="center_vertical"
         android:orientation="vertical">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/avatar_colour"
+            android:textAppearance="?attr/textAppearanceHeadlineSmall"
+            android:textColor="@color/purple" />
 
         <RadioGroup
             android:id="@+id/rg_avatar"
